@@ -9,12 +9,12 @@
     <meta name="theme-color" content="#f9f1e4" />
     <title>نوآر برو | از دانه تا فنجان</title>
     <link rel="icon" href="./mark.svg" />
-    <link rel="preload" href="./bean.glb" as="fetch" crossorigin />
-    <script type="module" crossorigin src="./assets/index-Bq0RbEYi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCn385tj.css">
+    <script type="module" crossorigin src="./assets/index-ZAKoEHzl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DGCESLMT.css">
   </head>
   <body>
-    <main>
+    <main data-mode="light">
+      <div class="warm" aria-hidden="true"></div>
       <header>
         <button class="brand" aria-label="آغاز نوآر برو">
           <img src="./mark.svg" alt="" />نوآر برو
@@ -30,7 +30,11 @@
         </div>
       </header>
       <div id="set">
-        <div id="fallback"><img src="./0.webp" alt="" /></div>
+        <div id="fallback" aria-hidden="true">
+          <div class="strip">
+            <div class="contact"></div>
+          </div>
+        </div>
         <canvas
           aria-label="سفر قهوه از دانه تا فنجان. برای چرخاندن دانه و بستهٔ قهوه، روی آن‌ها بکشید."
         ></canvas>
@@ -83,7 +87,8 @@
         </div>
         <nav></nav>
         <div class="options">
-          <button id="wire" aria-pressed="false">نمای سیمی دانه</button
+          <button id="light" aria-pressed="false">حالت سبک</button>
+          <button hidden id="wire" aria-pressed="false">نمای سیمی دانه</button
           ><button id="full">تمام‌صفحه</button>
         </div>
       </article>
