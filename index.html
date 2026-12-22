@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="fa-IR" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -7,84 +7,84 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <meta name="theme-color" content="#f9f1e4" />
-    <title>Noir Brew — From bean to cup</title>
+    <title>نوآر برو | از دانه تا فنجان</title>
     <link rel="icon" href="./mark.svg" />
     <link rel="preload" href="./bean.glb" as="fetch" crossorigin />
-    <script type="module" crossorigin src="./assets/index-Bb3MhFJM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CK-a5agH.css">
+    <script type="module" crossorigin src="./assets/index-B_6F2dnw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-xG639ggS.css">
   </head>
   <body>
     <main>
       <header>
-        <button class="brand" aria-label="Noir Brew opening">
-          <img src="./mark.svg" alt="" />Noir Brew
+        <button class="brand" aria-label="آغاز نوآر برو">
+          <img src="./mark.svg" alt="" />نوآر برو
         </button>
         <div class="tools">
-          <button id="sound" aria-label="Ambient sound" aria-pressed="false">
+          <button id="sound" aria-label="صدای محیط" aria-pressed="false">
             <span class="bars"><i></i><i></i><i></i><i></i><i></i></span
-            ><span id="audioText">Sound off</span>
+            ><span id="audioText">صدا خاموش</span>
           </button>
           <button id="menu" aria-haspopup="dialog">
-            Chapters <span class="burger"></span>
+            فصل‌ها <span class="burger"></span>
           </button>
         </div>
       </header>
       <div id="set">
         <div id="fallback"><img src="./0.webp" alt="" /></div>
         <canvas
-          aria-label="Interactive coffee journey. Drag to rotate the bean and coffee pouch."
+          aria-label="سفر قهوه از دانه تا فنجان. برای چرخاندن دانه و بستهٔ قهوه، روی آن‌ها بکشید."
         ></canvas>
       </div>
       <div class="intro">
         <img width="70" src="./mark.svg" alt="" />
-        <h1>Noir Brew</h1>
+        <h1>نوآر برو</h1>
         <div class="credit" lang="fa" dir="rtl">ساخت و طراحی حسین کاهکش
 <small>کانسپت و نمونه</small></div>
       </div>
       <div class="copy"></div>
       <div class="inspect">
-        <button class="turn" aria-label="Rotate left">↶</button
-        ><span class="label">Drag to rotate</span
-        ><button class="turn" aria-label="Rotate right">↷</button>
+        <button class="turn" aria-label="چرخش به چپ">↶</button
+        ><span class="label">برای چرخاندن بکشید</span
+        ><button class="turn" aria-label="چرخش به راست">↷</button>
       </div>
       <footer>
         <button id="scroll">
           <span class="round"
             ><svg viewBox="0 0 24 24">
               <path d="M12 2v19m-7-7 7 7 7-7" /></svg></span
-          ><span class="label">Scroll to explore</span>
+          ><span class="label">برای ادامه پایین بروید</span>
         </button>
         <div class="seek">
-          <output>01</output
+          <output>۰۱</output
           ><input
             type="range"
             min="0"
             max="6"
             step=".001"
             value="0"
-            aria-label="Journey progress"
-          /><span>07</span>
+            aria-label="پیشرفت سفر"
+          /><span>۰۷</span>
         </div>
         <div class="arrows">
-          <button class="round" id="prev" aria-label="Previous chapter">
+          <button class="round" id="prev" aria-label="فصل پیشین">
             <svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7" /></svg>
           </button>
-          <button class="round" id="next" aria-label="Next chapter">
+          <button class="round" id="next" aria-label="فصل بعدی">
             <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></svg>
           </button>
         </div>
       </footer>
     </main>
-    <dialog aria-label="Chapters">
+    <dialog aria-label="فصل‌ها">
       <article>
         <div class="label">
-          Chapters
-          <button class="round" id="close" aria-label="Close">×</button>
+          فصل‌ها
+          <button class="round" id="close" aria-label="بستن">×</button>
         </div>
         <nav></nav>
         <div class="options">
-          <button id="wire" aria-pressed="false">Bean wireframe</button
-          ><button id="full">Fullscreen</button>
+          <button id="wire" aria-pressed="false">نمای سیمی دانه</button
+          ><button id="full">تمام‌صفحه</button>
         </div>
       </article>
     </dialog>
