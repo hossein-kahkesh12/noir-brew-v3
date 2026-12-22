@@ -1,48 +1,91 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f9f1e4">
-  <title>The Origin — Noir Brew</title>
-  <link rel="icon" href="./mark.svg">
-  <script type="module" crossorigin src="./assets/index-DjerFHin.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-O8dY5gPd.css">
-</head>
-<body>
-  <main>
-    <canvas aria-label="3D coffee bean. Scroll to split the bean, or drag horizontally to rotate."></canvas>
-    <header>
-      <div class="brand"><img src="./mark.svg" alt="">Noir Brew</div>
-      <div class="tools">
-        <button id="wire" aria-pressed="false" title="Toggle mesh view">
-          <svg viewBox="0 0 24 24"><path d="M12 1 22 6.5v11L12 23 2 17.5v-11zM2 6.5 12 12l10-5.5M12 12v11"/></svg>
-          Wireframe
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f9f1e4" />
+    <title>Noir Brew — From bean to cup</title>
+    <link rel="icon" href="./mark.svg" />
+    <script type="module" crossorigin src="./assets/index-DArDOmEr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CCDDUxEU.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <button class="brand" aria-label="Noir Brew opening">
+          <img src="./mark.svg" alt="" />Noir Brew
         </button>
-        <span class="rule"></span>
-        <button id="expand" aria-label="Enter fullscreen" title="Enter fullscreen">
-          <svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
-        </button>
+        <div class="tools">
+          <button id="sound" aria-label="Ambient sound" aria-pressed="false">
+            <span class="bars"><i></i><i></i><i></i><i></i><i></i></span
+            ><span id="audioText">Sound off</span>
+          </button>
+          <button id="menu" aria-haspopup="dialog">
+            Chapters <span class="burger"></span>
+          </button>
+        </div>
+      </header>
+      <div id="set">
+        <div id="fallback"><img src="./0.webp" alt="" /></div>
+        <canvas
+          aria-label="Interactive coffee journey. Drag to rotate the bean and coffee pouch."
+        ></canvas>
       </div>
-    </header>
-    <section>
-      <div class="label"><i></i>Specimen 01</div>
-      <h1>The <br>Origin<span>.</span></h1>
-      <p><em>Coffea arabica</em><b>/</b>Medium roast</p>
-      <div class="credit" lang="fa" dir="rtl">ساخت و طراحی حسین کاهکش
+      <div class="intro">
+        <img width="70" src="./mark.svg" alt="" />
+        <h1>Noir Brew</h1>
+        <div class="credit" lang="fa" dir="rtl">ساخت و طراحی حسین کاهکش
 <small>کانسپت و نمونه</small></div>
-    </section>
-    <div id="status" role="status">Loading specimen…</div>
-    <footer>
-      <button id="scroll"><span class="round"><svg viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7"/></svg></span><span class="label">Scroll to split</span></button>
-      <div class="seek">
-        <input aria-label="Bean separation" type="range" min="0" max="100" step="0.1" value="0">
-        <output>0%</output>
-        <button id="reset" class="round" aria-label="Reset view" title="Reset view">
-          <svg viewBox="0 0 24 24"><path d="M19.7 8A8.5 8.5 0 1 0 20 15M20 2v6h-6"/></svg>
-        </button>
       </div>
-    </footer>
-  </main>
-</body>
+      <div class="copy"></div>
+      <div class="inspect">
+        <button class="turn" aria-label="Rotate left">↶</button
+        ><span class="label">Drag to rotate</span
+        ><button class="turn" aria-label="Rotate right">↷</button>
+      </div>
+      <footer>
+        <button id="scroll">
+          <span class="round"
+            ><svg viewBox="0 0 24 24">
+              <path d="M12 2v19m-7-7 7 7 7-7" /></svg></span
+          ><span class="label">Scroll to explore</span>
+        </button>
+        <div class="seek">
+          <output>01</output
+          ><input
+            type="range"
+            min="0"
+            max="6"
+            step=".001"
+            value="0"
+            aria-label="Journey progress"
+          /><span>07</span>
+        </div>
+        <div class="arrows">
+          <button class="round" id="prev" aria-label="Previous chapter">
+            <svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7" /></svg>
+          </button>
+          <button class="round" id="next" aria-label="Next chapter">
+            <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></svg>
+          </button>
+        </div>
+      </footer>
+    </main>
+    <dialog aria-label="Chapters">
+      <article>
+        <div class="label">
+          Chapters
+          <button class="round" id="close" aria-label="Close">×</button>
+        </div>
+        <nav></nav>
+        <div class="options">
+          <button id="wire" aria-pressed="false">Bean wireframe</button
+          ><button id="full">Fullscreen</button>
+        </div>
+      </article>
+    </dialog>
+  </body>
 </html>
